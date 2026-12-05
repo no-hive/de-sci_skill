@@ -1,10 +1,13 @@
-# chatgpt setup
+# ChatGPT installation
 
-Use the product's native custom skill upload if it is available for your account. Upload a package containing SKILL.md plus references/ and sources/, respecting the product's documented archive layout. Enable the skill, then ask: “I study geology. Help me find relevant DeSci opportunities.”
+1. Download the skill ZIP using the button above.
+2. In ChatGPT, open Plugins, then select the Skills tab.
+3. Choose Add → Upload from your computer and select desci-navigator.zip.
+4. Wait for the upload scan, then install or enable DeSci Navigator using the controls shown.
+5. Start a new conversation and ask: “Use DeSci Navigator. I study geology. Where should I begin?”
 
-For ChatGPT, availability depends on plan, workspace and surface; Codex has a separate skill installation process.
+Skills require an eligible account and workspace configuration. If Skills is absent, native installation is unavailable in that account.
 
-If native skills are unavailable, paste docs/portable-guide.md into a conversation or supported project instructions. This fallback does not install a skill and cannot guarantee access to repository files. Enable web access when available; report verification limits otherwise.
+Official documentation: https://help.openai.com/en/articles/20001066-skills-in-chatgpt
 
-Check the current official product documentation before publishing exact UI steps. No universal install command is claimed. Packages do not automatically update.
-
+Downloaded packages are snapshots. Reinstall after updates.

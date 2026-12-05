@@ -6,10 +6,10 @@ A practical guide from a scientist's research needs to decentralized science opp
 
 The curated catalog is intentionally empty. Maintainer-selected opportunities can be added later. The skill already defines intake, eligibility gates, verification, comparison and application preparation.
 
-## Use
-Download the repository ZIP from Code → Download ZIP. For native skills, package SKILL.md, references/ and sources/ together using the target product's documented upload layout. A standalone SKILL.md loses its supporting files. See adapters/ for instructions. No account credentials or wallet are required to use these instructions.
+## Install
+Use the agent selector on the landing page, or follow adapters/. Download docs/downloads/desci-navigator.zip for root-layout imports or docs/downloads/desci-navigator-claude.zip for Claude's folder-layout upload. Packages include SKILL.md, references/, sources/ and MIT LICENSE. No chat prompt fallback is supplied.
 
-For a browser-only chat use docs/portable-guide.md as context. This is a compact fallback and does not install a native skill. Web access is required to verify current opportunities. Uploaded packages are snapshots; reinstall after updates.
+Run python3 scripts/package_skill.py after changing the skill or catalog to refresh website downloads. Uploaded packages are snapshots. Web tools are needed to verify current opportunities. Product access and workspace policies apply; exact steps may change.
 
 ## Maintain
 Edit sources/opportunities.json using the template and source guide. Keep references separate from catalog records. Record changes in CHANGELOG.md. Run manual evaluations in evals/ before releasing changed behavior. MIT applies to repository content; linked third-party sources retain their rights.

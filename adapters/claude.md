@@ -1,10 +1,13 @@
-# claude setup
+# Claude installation
 
-Use the product's native custom skill upload if it is available for your account. Upload a package containing SKILL.md plus references/ and sources/, respecting the product's documented archive layout. Enable the skill, then ask: “I study geology. Help me find relevant DeSci opportunities.”
+1. Download the skill ZIP using the button above. Keep the ZIP file intact.
+2. In Claude, open Customize → Skills.
+3. Click +, choose Create skill, then Upload a skill.
+4. Upload desci-navigator-claude.zip and enable DeSci Navigator in your skills list.
+5. Start a new conversation and ask: “Use DeSci Navigator. I study geology. Where should I begin?”
 
-For Claude, distinguish Claude web skill uploads from Claude Code filesystem skills.
+Requires skills and code execution to be enabled. Workspace policies may apply.
 
-If native skills are unavailable, paste docs/portable-guide.md into a conversation or supported project instructions. This fallback does not install a skill and cannot guarantee access to repository files. Enable web access when available; report verification limits otherwise.
+Official documentation: https://support.claude.com/en/articles/12512180-use-skills-in-claude
 
-Check the current official product documentation before publishing exact UI steps. No universal install command is claimed. Packages do not automatically update.
-
+Downloaded packages are snapshots. Reinstall after updates.
