@@ -4,8 +4,8 @@ Thank you for helping scientists find useful decentralized science opportunities
 
 ## Choose a contribution
 
-- **Improve the skill:** suggest a change to the matching workflow, explanations, safety, accessibility, or documentation using the [skill improvement form](https://github.com/no-hive/de-sci_skill/issues/new?template=skill-improvement.yml).
-- **Add or revise an opportunity:** use the [opportunity form](https://github.com/no-hive/de-sci_skill/issues/new?template=opportunity.yml) to submit the details without editing JSON. Use one form for each distinct opportunity, program, or use, even if they belong to the same organization. You can also report an opportunity that has closed or become inactive.
+- **Improve the skill:** suggest a change to the matching workflow, explanations, safety, accessibility, or documentation using the [skill improvement form](https://github.com/no-hive/desci-skill/issues/new?template=skill-improvement.yml).
+- **Add or revise an opportunity:** use the [opportunity form](https://github.com/no-hive/desci-skill/issues/new?template=opportunity.yml) to submit the details without editing JSON. Use one form for each distinct opportunity, program, or use, even if they belong to the same organization. You can also report an opportunity that has closed or become inactive.
 
 The forms create **public GitHub issues**. They do not automatically create files, commits, or pull requests. Maintainers review the evidence, may ask questions, and can create or request a pull request. A suggestion is not a promise of inclusion. Pull requests are welcome if you prefer to make the changes yourself.
 
@@ -18,12 +18,11 @@ The forms create **public GitHub issues**. They do not automatically create file
 
    ```bash
    python3 scripts/build_catalog_index.py
-   python3 scripts/package_skill.py
    ```
 
-5. Commit the changed record, regenerated `sources/index.json` and both files under `docs/downloads/`. Open a pull request and link any related issue. Explain the changes and cite sources.
+5. Commit the changed record, regenerated `sources/index.json`. Open a pull request and link any related issue. Explain the changes and cite sources.
 
-For a skill improvement, update the relevant instructions or references, rebuild the skill packages with `python3 scripts/package_skill.py`, and describe an example of the changed behavior in your PR. Site-only changes do not require repackaging the skill.
+For a skill improvement, update the relevant instructions or references, and describe an example of the changed behavior in your PR.
 
 ## Pull request templates
 
@@ -36,4 +35,4 @@ GitHub does not automatically offer a dropdown for these multiple PR templates. 
 
 ## Maintainer review
 
-Check primary sources and each claim, eligibility, geography, status, deadlines, contacts, costs, wallet and token requirements, data and IP terms. Record the date checked separately from each source's publication or update date and the latest observed project activity. Keep unresolved information unknown. Rebuild the index and packages after accepting catalog changes. Close or mark outdated records without erasing useful provenance; never auto-merge an unreviewed submission.
+Check primary sources and each claim, eligibility, geography, status, deadlines, contacts, costs, wallet and token requirements, data and IP terms. Record the date checked separately from each source's publication or update date and the latest observed project activity. Keep unresolved information unknown. Rebuild the index after accepting catalog changes. Close or mark outdated records without erasing useful provenance; never auto-merge an unreviewed submission.

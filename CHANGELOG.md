@@ -6,3 +6,6 @@ Initial portable skill, empty curated catalog, opportunity template, matching wo
 
 ## 0.2.0 — 2026-12-05
 Minimal landing page with agent selector, installation steps, copy controls and native skill downloads. Removed portable chat prompt. Added reproducible package builder.
+
+## Unreleased
+Use one agent-assisted installation prompt across the landing page and README. Remove obsolete platform-specific instructions and downloadable package maintenance.

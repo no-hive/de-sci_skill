@@ -14,6 +14,5 @@
 - [ ] The record follows sources/opportunity.template.json and sources/README.md.
 - [ ] Dates, status, contacts, costs, data and IP terms are supported or marked unknown.
 - [ ] I ran `python3 scripts/build_catalog_index.py`.
-- [ ] I ran `python3 scripts/package_skill.py`.
-- [ ] I included the updated index and both installation packages.
+- [ ] I included the updated index.
 - [ ] No private information or credentials are included.
