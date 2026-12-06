@@ -1,0 +1,96 @@
+{
+  "id": "researchhub-consciousness-rfp",
+  "name": "Consciousness research request for proposals",
+  "organization": "ResearchHub",
+  "project_url": "https://www.researchhub.com/",
+  "kind": "funding",
+  "summary": "Consciousness research request for proposals.",
+  "disciplines": [
+    "neuroscience",
+    "consciousness research",
+    "artificial intelligence",
+    "physics"
+  ],
+  "work_types": [
+    "experimental research",
+    "theoretical research",
+    "replication"
+  ],
+  "research_needs": [
+    "funding"
+  ],
+  "stages": [
+    "planning"
+  ],
+  "program_name": "Consciousness research request for proposals",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [
+      "university labs",
+      "institutes",
+      "independent researchers",
+      "companies"
+    ],
+    "requirements": [
+      "Rigorous testable plan; follow the call requirements."
+    ],
+    "exclusions": [],
+    "geography_scope": "worldwide"
+  },
+  "status": "open",
+  "deadline": "2029-12-31",
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Awards described as $50,000–$250,000 per project, subject to available funds and selection."
+  ],
+  "limitations": [
+    "Only rigorous testable work on consciousness fits the call.",
+    "Funded work, data and code are to be published openly.",
+    "The $1 million target concerns fundraising, not a guaranteed amount already raised."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Researchers retain IP; funded results, data and code are published openly, according to the call.",
+  "risks": [],
+  "official_url": "https://www.researchhub.com/consciousness",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "General support",
+      "value": "hello@researchhub.com",
+      "url": "mailto:hello@researchhub.com",
+      "source_url": "https://www.researchhub.com/tos"
+    },
+    {
+      "type": "discord",
+      "label": "ResearchHub Foundation community",
+      "value": "ResearchHub Foundation Discord",
+      "url": "https://discord.gg/researchhub-foundation",
+      "source_url": "https://docs.researchhub.com/welcome/links"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.researchhub.com/consciousness",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "ResearchHub",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Deadline timezone not specified. On 2026-12-06 the page showed $121,555 raised toward a $1 million target by 2026-12-31; this figure can change."
+}

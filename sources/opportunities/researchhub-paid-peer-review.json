@@ -1,0 +1,85 @@
+{
+  "id": "researchhub-paid-peer-review",
+  "name": "Paid public peer review",
+  "organization": "ResearchHub",
+  "project_url": "https://www.researchhub.com/",
+  "kind": "other",
+  "summary": "Paid public peer review.",
+  "disciplines": [
+    "multidisciplinary"
+  ],
+  "work_types": [
+    "peer review",
+    "scientific evaluation"
+  ],
+  "research_needs": [
+    "income",
+    "scientific collaboration"
+  ],
+  "stages": [
+    "any"
+  ],
+  "program_name": "Paid public peer review",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "The platform advertises $150 in RSC for an accepted review; terms can change."
+  ],
+  "limitations": [
+    "Reviews require relevant expertise and editorial acceptance; individual bounties have their own deadlines.",
+    "RSC compensation is token-denominated; verify current payment and withdrawal terms."
+  ],
+  "costs": [],
+  "token_requirement": "Payment is described as RSC; token ownership requirement for participation is not confirmed.",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://www.researchhub.com/peer-review",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "General support",
+      "value": "hello@researchhub.com",
+      "url": "mailto:hello@researchhub.com",
+      "source_url": "https://www.researchhub.com/tos"
+    },
+    {
+      "type": "discord",
+      "label": "ResearchHub Foundation community",
+      "value": "ResearchHub Foundation Discord",
+      "url": "https://discord.gg/researchhub-foundation",
+      "source_url": "https://docs.researchhub.com/welcome/links"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.researchhub.com/peer-review",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "ResearchHub",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

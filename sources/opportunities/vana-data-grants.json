@@ -1,0 +1,86 @@
+{
+  "id": "vana-data-grants",
+  "name": "Data Grants for tools, data collectives and research",
+  "organization": "Vana",
+  "project_url": "https://vana.org/",
+  "kind": "funding",
+  "summary": "Data Grants for tools, data collectives and research.",
+  "disciplines": [
+    "data science",
+    "artificial intelligence"
+  ],
+  "work_types": [
+    "tool development",
+    "data collective creation",
+    "research"
+  ],
+  "research_needs": [
+    "funding"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Data Grants for tools, data collectives and research",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "open",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": true,
+  "benefits": [
+    "Potential funding for tools, data collectives and research advancing the network."
+  ],
+  "limitations": [
+    "Exact eligibility, grant amounts and payout conditions need confirmation."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://vana.org/participate",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "discord",
+      "label": "Vana community",
+      "value": "Vana Discord",
+      "url": "https://discord.gg/vana",
+      "source_url": "https://vana.org/participate"
+    },
+    {
+      "type": "social",
+      "label": "Vana on X",
+      "value": "@vana",
+      "url": "https://x.com/vana",
+      "source_url": "https://vana.org/participate"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vana.org/participate",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "Vana",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": "2026-10-15",
+    "date_precision": "day",
+    "description": "The official site listed a Vana App update.",
+    "source_url": "https://vana.org/"
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

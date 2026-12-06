@@ -1,0 +1,81 @@
+{
+  "id": "cryodao-fellowship",
+  "name": "CryoDAO Fellowship microgrants",
+  "organization": "CryoDAO",
+  "project_url": "https://cryodao.org/",
+  "kind": "funding",
+  "summary": "CryoDAO Fellowship microgrants.",
+  "disciplines": [
+    "cryopreservation"
+  ],
+  "work_types": [
+    "research",
+    "education",
+    "conference attendance"
+  ],
+  "research_needs": [
+    "microgrant",
+    "professional development"
+  ],
+  "stages": [
+    "any"
+  ],
+  "program_name": "CryoDAO Fellowship microgrants",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Scientist, student, or person interested in cryopreservation."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "open",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": true,
+  "benefits": [
+    "Need-based microgrants of $100–$3,000; applications are reviewed on a rolling basis."
+  ],
+  "limitations": [
+    "A compatible wallet or supported USDC deposit address is needed to receive funds if selected.",
+    "The fellowship page says it takes no project equity or IP."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Ethereum-compatible wallet or supported USDC deposit address required to receive funds if selected.",
+  "data_requirements": [],
+  "ip_terms": "The fellowship states it takes no equity or IP.",
+  "risks": [],
+  "official_url": "https://cryodao.org/fellowship",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "contact_form",
+      "label": "Community and contact",
+      "value": "CryoDAO contact page",
+      "url": "https://www.cryodao.org/contact",
+      "source_url": "https://www.cryodao.org/contact"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cryodao.org/fellowship",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "CryoDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

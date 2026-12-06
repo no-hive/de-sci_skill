@@ -1,0 +1,87 @@
+{
+  "id": "athenadao-womens-health-research-funding",
+  "name": "Funding for women’s health research",
+  "organization": "AthenaDAO",
+  "project_url": "https://www.athenadao.co/",
+  "kind": "funding",
+  "summary": "Funding for women’s health research.",
+  "disciplines": [
+    "womens health",
+    "reproductive health",
+    "biomedical research"
+  ],
+  "work_types": [
+    "translational research",
+    "biomedical research"
+  ],
+  "research_needs": [
+    "funding",
+    "expert feedback"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Funding for women’s health research",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [
+      "professors",
+      "postdoctoral researchers",
+      "research scientists",
+      "students",
+      "early-stage biotechnology startups"
+    ],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "worldwide"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "The researcher page describes typical funding of $50,000–$150,000, with variation by project."
+  ],
+  "limitations": [
+    "Projects are assessed in cohorts; confirm the next intake.",
+    "IP ownership and licences are negotiated case by case."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Negotiated per project; AthenaDAO or the institution and third parties may own or license IP.",
+  "risks": [],
+  "official_url": "https://www.athenadao.co/for-researchers",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "Researcher inquiries",
+      "value": "community@athenadao.co",
+      "url": "mailto:community@athenadao.co",
+      "source_url": "https://www.athenadao.co/for-researchers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.athenadao.co/for-researchers",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "AthenaDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "vitadao-longevity-fellowship",
+  "name": "VitaDAO Longevity Fellowship",
+  "organization": "VitaDAO",
+  "project_url": "https://www.vitadao.com/",
+  "kind": "funding",
+  "summary": "VitaDAO Longevity Fellowship.",
+  "disciplines": [
+    "longevity",
+    "aging biology"
+  ],
+  "work_types": [
+    "research",
+    "conference attendance",
+    "professional development"
+  ],
+  "research_needs": [
+    "potential fellowship funding"
+  ],
+  "stages": [
+    "early-stage"
+  ],
+  "program_name": "VitaDAO Longevity Fellowship",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "The program page describes support for research and professional development."
+  ],
+  "limitations": [
+    "A currently open application round and current funding terms were not confirmed; monitor or contact VitaDAO."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://www.vitadao.com/projects/vitadao-fellowship",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "Research funding",
+      "value": "discovery@vitadao.com",
+      "url": "mailto:discovery@vitadao.com",
+      "source_url": "https://www.vitadao.com/blog/vitadao-longevity-newsletter-august-26"
+    },
+    {
+      "type": "forum",
+      "label": "Governance forum",
+      "value": "VitaDAO forum",
+      "url": "https://gov.vitadao.com/",
+      "source_url": "https://www.vitadao.com/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.vitadao.com/projects/vitadao-fellowship",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "VitaDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": "2026-11-29",
+    "date_precision": "day",
+    "description": "A longevity research funding proposal appeared in the governance forum.",
+    "source_url": "https://gov.vitadao.com/latest"
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

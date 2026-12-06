@@ -1,0 +1,87 @@
+{
+  "id": "ocean-compute-to-data",
+  "name": "Compute-to-data infrastructure",
+  "organization": "Ocean Protocol",
+  "project_url": "https://oceanprotocol.com/",
+  "kind": "data",
+  "summary": "Compute-to-data infrastructure.",
+  "disciplines": [
+    "data science",
+    "artificial intelligence"
+  ],
+  "work_types": [
+    "data analysis",
+    "model development"
+  ],
+  "research_needs": [
+    "data infrastructure",
+    "restricted data computation"
+  ],
+  "stages": [
+    "development"
+  ],
+  "program_name": "Compute-to-data infrastructure",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Explore computation against data using Ocean compute-to-data infrastructure."
+  ],
+  "limitations": [
+    "Access to suitable datasets, security properties, costs and technical support depend on the implementation and provider."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://docs.oceanprotocol.com/discover",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "Ocean Network support",
+      "value": "help@oncompute.ai",
+      "url": "mailto:help@oncompute.ai",
+      "source_url": "https://nodes.oceanprotocol.com/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://docs.oceanprotocol.com/discover",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "Ocean Protocol",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.oceanprotocol.com/data-scientists",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "Ocean Protocol",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": "2026-09-11",
+    "date_precision": "day",
+    "description": "Ocean announced network inference.",
+    "source_url": "https://blog.oceanprotocol.com/ocean-network-inference-is-on-your-first-6-hours-are-on-us-56754de01884"
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "researchhub-research-funding",
+  "name": "Research funding and independent proposals",
+  "organization": "ResearchHub",
+  "project_url": "https://www.researchhub.com/",
+  "kind": "funding",
+  "summary": "Research funding and independent proposals.",
+  "disciplines": [
+    "multidisciplinary"
+  ],
+  "work_types": [
+    "research",
+    "proposal writing"
+  ],
+  "research_needs": [
+    "funding"
+  ],
+  "stages": [
+    "early-stage",
+    "planning"
+  ],
+  "program_name": "Research funding and independent proposals",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Identity verification and linked ORCID according to funding-recipient documentation."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Submit to a request for proposals or crowdfund a standalone proposal."
+  ],
+  "limitations": [
+    "Funding is not guaranteed; confirm eligibility and payout route for each proposal.",
+    "International university applicants should verify whether a US 501(c)(3) intermediary is required."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://www.researchhub.com/fund",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "email",
+      "label": "General support",
+      "value": "hello@researchhub.com",
+      "url": "mailto:hello@researchhub.com",
+      "source_url": "https://www.researchhub.com/tos"
+    },
+    {
+      "type": "discord",
+      "label": "ResearchHub Foundation community",
+      "value": "ResearchHub Foundation Discord",
+      "url": "https://discord.gg/researchhub-foundation",
+      "source_url": "https://docs.researchhub.com/welcome/links"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.researchhub.com/fund",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "ResearchHub",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.researchhub.com/researchhub/product-features/fund/funding-recipients",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "ResearchHub",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

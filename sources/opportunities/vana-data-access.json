@@ -1,0 +1,96 @@
+{
+  "id": "vana-data-access",
+  "name": "Permissioned data access for applications",
+  "organization": "Vana",
+  "project_url": "https://vana.org/",
+  "kind": "data",
+  "summary": "Permissioned data access for applications.",
+  "disciplines": [
+    "data science",
+    "artificial intelligence",
+    "human data research"
+  ],
+  "work_types": [
+    "data analysis",
+    "application development"
+  ],
+  "research_needs": [
+    "data access",
+    "data infrastructure"
+  ],
+  "stages": [
+    "development"
+  ],
+  "program_name": "Permissioned data access for applications",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Infrastructure for applications to access participant data with permission."
+  ],
+  "limitations": [
+    "A suitable dataset, participant consent, terms, costs and research access are not guaranteed.",
+    "Assess applicable research ethics and personal-data requirements."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://vana.org/",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "discord",
+      "label": "Vana community",
+      "value": "Vana Discord",
+      "url": "https://discord.gg/vana",
+      "source_url": "https://vana.org/participate"
+    },
+    {
+      "type": "social",
+      "label": "Vana on X",
+      "value": "@vana",
+      "url": "https://x.com/vana",
+      "source_url": "https://vana.org/participate"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vana.org/",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "Vana",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://vana.org/blog/the-vega-upgrade-is-live",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "Vana",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": "2026-10-15",
+    "date_precision": "day",
+    "description": "The official site listed a Vana App update.",
+    "source_url": "https://vana.org/"
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}

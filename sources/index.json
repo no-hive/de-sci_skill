@@ -1,4 +1,364 @@
 {
   "version": 1,
-  "opportunities": []
+  "opportunities": [
+    {
+      "id": "athenadao-womens-health-research-funding",
+      "path": "opportunities/athenadao-womens-health-research-funding.json",
+      "name": "Funding for women’s health research",
+      "organization": "AthenaDAO",
+      "kind": "funding",
+      "disciplines": [
+        "womens health",
+        "reproductive health",
+        "biomedical research"
+      ],
+      "work_types": [
+        "translational research",
+        "biomedical research"
+      ],
+      "research_needs": [
+        "funding",
+        "expert feedback"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "bio-launchpad-funding",
+      "path": "opportunities/bio-launchpad-funding.json",
+      "name": "BIO Launchpad project funding",
+      "organization": "BIO Protocol",
+      "kind": "funding",
+      "disciplines": [
+        "biotechnology",
+        "life sciences"
+      ],
+      "work_types": [
+        "project development",
+        "fundraising"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "bio-openlabs-collaboration",
+      "path": "opportunities/bio-openlabs-collaboration.json",
+      "name": "OpenLabs early-stage scientific collaboration",
+      "organization": "BIO Protocol",
+      "kind": "collaboration",
+      "disciplines": [
+        "biotechnology",
+        "life sciences"
+      ],
+      "work_types": [
+        "hypothesis development",
+        "research collaboration"
+      ],
+      "research_needs": [
+        "feedback",
+        "collaboration",
+        "early funding"
+      ],
+      "stages": [
+        "idea",
+        "early-stage"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "cryodao-fellowship",
+      "path": "opportunities/cryodao-fellowship.json",
+      "name": "CryoDAO Fellowship microgrants",
+      "organization": "CryoDAO",
+      "kind": "funding",
+      "disciplines": [
+        "cryopreservation"
+      ],
+      "work_types": [
+        "research",
+        "education",
+        "conference attendance"
+      ],
+      "research_needs": [
+        "microgrant",
+        "professional development"
+      ],
+      "stages": [
+        "any"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "ocean-compute-to-data",
+      "path": "opportunities/ocean-compute-to-data.json",
+      "name": "Compute-to-data infrastructure",
+      "organization": "Ocean Protocol",
+      "kind": "data",
+      "disciplines": [
+        "data science",
+        "artificial intelligence"
+      ],
+      "work_types": [
+        "data analysis",
+        "model development"
+      ],
+      "research_needs": [
+        "data infrastructure",
+        "restricted data computation"
+      ],
+      "stages": [
+        "development"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ocean-network-compute",
+      "path": "opportunities/ocean-network-compute.json",
+      "name": "Ocean Network computing resources",
+      "organization": "Ocean Protocol",
+      "kind": "infrastructure",
+      "disciplines": [
+        "data science",
+        "artificial intelligence",
+        "computational research"
+      ],
+      "work_types": [
+        "compute jobs",
+        "model inference"
+      ],
+      "research_needs": [
+        "compute resources"
+      ],
+      "stages": [
+        "development",
+        "research"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "researchhub-consciousness-rfp",
+      "path": "opportunities/researchhub-consciousness-rfp.json",
+      "name": "Consciousness research request for proposals",
+      "organization": "ResearchHub",
+      "kind": "funding",
+      "disciplines": [
+        "neuroscience",
+        "consciousness research",
+        "artificial intelligence",
+        "physics"
+      ],
+      "work_types": [
+        "experimental research",
+        "theoretical research",
+        "replication"
+      ],
+      "research_needs": [
+        "funding"
+      ],
+      "stages": [
+        "planning"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "researchhub-paid-peer-review",
+      "path": "opportunities/researchhub-paid-peer-review.json",
+      "name": "Paid public peer review",
+      "organization": "ResearchHub",
+      "kind": "other",
+      "disciplines": [
+        "multidisciplinary"
+      ],
+      "work_types": [
+        "peer review",
+        "scientific evaluation"
+      ],
+      "research_needs": [
+        "income",
+        "scientific collaboration"
+      ],
+      "stages": [
+        "any"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "researchhub-publish-and-discuss",
+      "path": "opportunities/researchhub-publish-and-discuss.json",
+      "name": "Publish and discuss scientific research",
+      "organization": "ResearchHub",
+      "kind": "publishing",
+      "disciplines": [
+        "multidisciplinary"
+      ],
+      "work_types": [
+        "publishing",
+        "research discussion"
+      ],
+      "research_needs": [
+        "feedback",
+        "collaboration",
+        "dissemination"
+      ],
+      "stages": [
+        "any"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "researchhub-research-funding",
+      "path": "opportunities/researchhub-research-funding.json",
+      "name": "Research funding and independent proposals",
+      "organization": "ResearchHub",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary"
+      ],
+      "work_types": [
+        "research",
+        "proposal writing"
+      ],
+      "research_needs": [
+        "funding"
+      ],
+      "stages": [
+        "early-stage",
+        "planning"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "vana-data-access",
+      "path": "opportunities/vana-data-access.json",
+      "name": "Permissioned data access for applications",
+      "organization": "Vana",
+      "kind": "data",
+      "disciplines": [
+        "data science",
+        "artificial intelligence",
+        "human data research"
+      ],
+      "work_types": [
+        "data analysis",
+        "application development"
+      ],
+      "research_needs": [
+        "data access",
+        "data infrastructure"
+      ],
+      "stages": [
+        "development"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "vana-data-collectives",
+      "path": "opportunities/vana-data-collectives.json",
+      "name": "Create or develop a data collective",
+      "organization": "Vana",
+      "kind": "community",
+      "disciplines": [
+        "data science",
+        "artificial intelligence",
+        "human data research"
+      ],
+      "work_types": [
+        "data collective creation",
+        "community building"
+      ],
+      "research_needs": [
+        "data coordination",
+        "collaboration"
+      ],
+      "stages": [
+        "idea",
+        "development"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "vana-data-grants",
+      "path": "opportunities/vana-data-grants.json",
+      "name": "Data Grants for tools, data collectives and research",
+      "organization": "Vana",
+      "kind": "funding",
+      "disciplines": [
+        "data science",
+        "artificial intelligence"
+      ],
+      "work_types": [
+        "tool development",
+        "data collective creation",
+        "research"
+      ],
+      "research_needs": [
+        "funding"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "vitadao-longevity-fellowship",
+      "path": "opportunities/vitadao-longevity-fellowship.json",
+      "name": "VitaDAO Longevity Fellowship",
+      "organization": "VitaDAO",
+      "kind": "funding",
+      "disciplines": [
+        "longevity",
+        "aging biology"
+      ],
+      "work_types": [
+        "research",
+        "conference attendance",
+        "professional development"
+      ],
+      "research_needs": [
+        "potential fellowship funding"
+      ],
+      "stages": [
+        "early-stage"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "vitadao-longevity-research-funding",
+      "path": "opportunities/vitadao-longevity-research-funding.json",
+      "name": "Longevity research funding and incubation",
+      "organization": "VitaDAO",
+      "kind": "funding",
+      "disciplines": [
+        "longevity",
+        "aging biology",
+        "biotechnology"
+      ],
+      "work_types": [
+        "translational research",
+        "drug discovery",
+        "project development"
+      ],
+      "research_needs": [
+        "funding",
+        "incubation",
+        "expert feedback"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    }
+  ]
 }

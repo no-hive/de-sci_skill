@@ -1,0 +1,89 @@
+{
+  "id": "bio-launchpad-funding",
+  "name": "BIO Launchpad project funding",
+  "organization": "BIO Protocol",
+  "project_url": "https://bio.xyz/",
+  "kind": "funding",
+  "summary": "BIO Launchpad project funding.",
+  "disciplines": [
+    "biotechnology",
+    "life sciences"
+  ],
+  "work_types": [
+    "project development",
+    "fundraising"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "BIO Launchpad project funding",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Explore community-supported funding and project development."
+  ],
+  "limitations": [
+    "Project selection, token and intellectual property arrangements are project-specific.",
+    "Milestone-linked funding and micro-raises were described as under development in November 2026; availability is unconfirmed."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://bio.xyz/",
+  "application_url": null,
+  "contacts": [
+    {
+      "type": "social",
+      "label": "BIO Protocol on X",
+      "value": "@BioProtocol",
+      "url": "https://x.com/BioProtocol",
+      "source_url": "https://www.bio.xyz/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bio.xyz/",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "BIO Protocol",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/paulkhls/status/2126324684488581185",
+      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "publisher": "BIO Protocol",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "description": "BIO described its connected ecosystem and plans for Launchpad.",
+    "source_url": "https://x.com/BioProtocol/status/2126285980697292969"
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+}
