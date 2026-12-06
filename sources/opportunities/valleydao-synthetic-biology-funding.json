@@ -1,0 +1,85 @@
+{
+  "id": "valleydao-synthetic-biology-funding",
+  "name": "Translational synthetic biology funding",
+  "organization": "ValleyDAO",
+  "project_url": "https://www.valleydao.bio/",
+  "kind": "funding",
+  "summary": "Funding and translation support for synthetic biology research in climate, food and planetary health.",
+  "disciplines": [
+    "synthetic biology",
+    "climate biotechnology",
+    "food security"
+  ],
+  "work_types": [
+    "translational research",
+    "project development"
+  ],
+  "research_needs": [
+    "funding",
+    "commercialization",
+    "expert feedback"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Translational synthetic biology funding",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [
+      "academic researchers",
+      "independent researchers"
+    ],
+    "requirements": [
+      "Research applying synthetic biology or industrial biotechnology to climate, food or sustainable development."
+    ],
+    "exclusions": [
+      "Human or animal health, pharmaceuticals and medicine are outside the stated focus.",
+      "Some countries are excluded; consult the official FAQ and confirm current eligibility."
+    ],
+    "geography_scope": "restricted"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Funding and scientific or commercial support for selected projects."
+  ],
+  "limitations": [
+    "The page conflicts on amounts: it says up to $250,000 in one place and $50,000–$200,000 in the FAQ; confirm actual current terms.",
+    "Geographical exclusions last updated 2024 and further discretionary exclusions may apply.",
+    "Funding is selective and may be milestone-based; application form contents and current acceptance were not confirmed."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Negotiated per project; published options include joint ownership or exclusive licensing.",
+  "risks": [
+    "Research IP ownership, licensing, potential equity conversion and milestone terms require review."
+  ],
+  "official_url": "https://www.valleydao.bio/apply-for-funding",
+  "application_url": "https://www.valleydao.bio/apply-for-funding",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.valleydao.bio/apply-for-funding",
+      "claim": "Research focus, eligibility, conflicting funding amounts, geographic exclusions, IP terms and application link.",
+      "publisher": "ValleyDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "The embedded Airtable form did not render during this review. FAQ country list is dated 16 August 2024 and may have changed."
+}

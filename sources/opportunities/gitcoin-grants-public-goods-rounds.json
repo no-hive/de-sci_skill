@@ -1,0 +1,91 @@
+{
+  "id": "gitcoin-grants-public-goods-rounds",
+  "name": "Apply to Gitcoin public goods funding rounds",
+  "organization": "Gitcoin",
+  "project_url": "https://gitcoin.co/",
+  "kind": "funding",
+  "summary": "Create a project profile and apply to eligible community crowdfunding and grant rounds.",
+  "disciplines": [
+    "multidisciplinary",
+    "open source",
+    "cryptography",
+    "environment",
+    "open science"
+  ],
+  "work_types": [
+    "fundraising",
+    "open source development",
+    "research"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Apply to Gitcoin public goods funding rounds",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Meet the selected round’s eligibility and application rules."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Apply to matching or grant rounds for which the project meets the criteria."
+  ],
+  "limitations": [
+    "No current specific research or climate round was independently verified.",
+    "A project profile does not guarantee acceptance or matching; each round sets its own requirements.",
+    "Current Builder functionality and wallet requirements were not tested."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Unconfirmed for the current Builder flow; check the chosen round and payout method.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Funding depends on donor participation, matching criteria and individual round rules."
+  ],
+  "official_url": "https://gitcoin.co/program",
+  "application_url": "https://builder.gitcoin.co/",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://gitcoin.co/program",
+      "claim": "Gitcoin Grants program, Builder profiles, round applications and public-goods scope.",
+      "publisher": "Gitcoin",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://gitcoin.co/case-studies",
+      "claim": "Historical examples include DeSci, climate and privacy rounds; they do not establish a current round.",
+      "publisher": "Gitcoin",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Past Gitcoin DeSci, climate and privacy rounds demonstrate historical scope only; no live round claimed."
+}

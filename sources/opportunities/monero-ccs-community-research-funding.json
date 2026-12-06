@@ -1,0 +1,97 @@
+{
+  "id": "monero-ccs-community-research-funding",
+  "name": "Monero community crowdfunding proposals",
+  "organization": "Monero Community Crowdfunding System",
+  "project_url": "https://ccs.getmonero.org/",
+  "kind": "funding",
+  "summary": "Propose Monero-related research or development for community discussion and crowdfunding.",
+  "disciplines": [
+    "cryptography",
+    "privacy",
+    "computer science"
+  ],
+  "work_types": [
+    "research",
+    "open source development",
+    "proposal writing"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "idea",
+    "development"
+  ],
+  "program_name": "Monero community crowdfunding proposals",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Prepare a public proposal for work relevant to Monero and submit through the CCS process."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Community members can propose milestone-based work for possible XMR crowdfunding."
+  ],
+  "limitations": [
+    "Proposals require community review and fundraising; acceptance and funding are not guaranteed.",
+    "Monero ecosystem relevance is necessary; this is not general-purpose funding.",
+    "Deadlines and payout schedules vary by proposal."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "A Monero payout address is needed for XMR funding; check current instructions.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Funding depends on donors and community approval; XMR value and liquidity can change."
+  ],
+  "official_url": "https://ccs.getmonero.org/how-to-ccs/",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://ccs.getmonero.org/how-to-ccs/",
+      "claim": "Proposal submission, milestones and requested Monero amounts.",
+      "publisher": "Monero CCS",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://ccs.getmonero.org/what-is-ccs/",
+      "claim": "Community review, funding, milestones and payout process.",
+      "publisher": "Monero CCS",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://ccs.getmonero.org/proposals/emsczkp-research-folding-gbp.html",
+      "claim": "Example of Monero cryptography research supported through CCS; does not establish future terms.",
+      "publisher": "Monero CCS",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Guidance describes an ongoing submission process; a submission was not made. Do not imply all milestones require full funding first."
+}

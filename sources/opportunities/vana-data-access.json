@@ -67,7 +67,7 @@
   "sources": [
     {
       "url": "https://vana.org/",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Vana describes permission-based data portability in its September 2026 Vega announcement.",
       "publisher": "Vana",
       "published_at": null,
       "updated_at": null,
@@ -76,7 +76,7 @@
     },
     {
       "url": "https://vana.org/blog/the-vega-upgrade-is-live",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Additional background; individual terms require separate verification.",
       "publisher": "Vana",
       "published_at": null,
       "updated_at": null,
@@ -92,5 +92,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: Vana describes permission-based data portability in its September 2026 Vega announcement. Actual access to a suitable dataset, costs and research-specific conditions were not verified."
 }

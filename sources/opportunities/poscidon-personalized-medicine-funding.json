@@ -1,0 +1,98 @@
+{
+  "id": "poscidon-personalized-medicine-funding",
+  "name": "Personalized medicine research funding",
+  "organization": "PoSciDonDAO",
+  "project_url": "https://www.poscidon.com/",
+  "kind": "funding",
+  "summary": "Apply for support for personalized medicine research.",
+  "disciplines": [
+    "personalized medicine",
+    "biotechnology",
+    "biomedical research"
+  ],
+  "work_types": [
+    "translational research",
+    "project development"
+  ],
+  "research_needs": [
+    "funding",
+    "commercialization"
+  ],
+  "stages": [
+    "early-stage"
+  ],
+  "program_name": "Personalized medicine research funding",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [
+      "academic research groups",
+      "private labs",
+      "early-stage biotechnology companies"
+    ],
+    "requirements": [
+      "Project in personalized medicine; the form requests contact and project information."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Potential funding and commercialization support for selected research projects."
+  ],
+  "limitations": [
+    "The application form is visible, but current acceptance, funding amounts and decision timelines were not confirmed.",
+    "The whitepaper discusses commercialization of research IP and data; project terms must be checked before disclosure or acceptance."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Project-specific terms unconfirmed; whitepaper describes IP and data commercialization.",
+  "risks": [
+    "Application includes contact and project information; review confidentiality and IP terms before submitting."
+  ],
+  "official_url": "https://www.poscidon.com/apply-for-funding",
+  "application_url": "https://www.poscidon.com/apply-for-funding",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.poscidon.com/apply-for-funding",
+      "claim": "Application form for personalized medicine research and fields requested.",
+      "publisher": "PoSciDonDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.poscidon.com/poscidondao-whitepaper.pdf",
+      "claim": "Focus on early-stage personalized medicine, research IP and protocol built on Base.",
+      "publisher": "PoSciDonDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.poscidon.com/projects",
+      "claim": "Examples of projects and funding amounts; these do not establish future award terms.",
+      "publisher": "PoSciDonDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "The application page loads but no submission was made. Base is the protocol network, not proof that applicants need a wallet or tokens."
+}

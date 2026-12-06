@@ -1,0 +1,84 @@
+{
+  "id": "protocol-guild-ethereum-core-research",
+  "name": "Protocol Guild membership for Ethereum core research",
+  "organization": "Protocol Guild",
+  "project_url": "https://www.protocolguild.org/",
+  "kind": "funding",
+  "summary": "Collective support for eligible ongoing Ethereum layer 1 protocol research and development contributors.",
+  "disciplines": [
+    "cryptography",
+    "computer science",
+    "blockchain research"
+  ],
+  "work_types": [
+    "protocol research",
+    "open source development"
+  ],
+  "research_needs": [
+    "funding",
+    "research community"
+  ],
+  "stages": [
+    "development",
+    "maintenance"
+  ],
+  "program_name": "Protocol Guild membership for Ethereum core research",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "At least six months of continuous eligible Ethereum layer 1 core R&D contributions and ongoing work; an existing member proposes additions."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Eligible members may receive a time-weighted share of donated funds under the Guild mechanism."
+  ],
+  "limitations": [
+    "Membership is peer-curated and not guaranteed; it is not a general project grant.",
+    "Funding is limited to eligible Ethereum layer 1 core contributions, and the amount depends on available funds and weighting."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Onchain distribution uses a controlled Ethereum address; confirm current collection requirements.",
+  "data_requirements": [],
+  "ip_terms": "Eligibility requires open source under an OSI-approved license.",
+  "risks": [],
+  "official_url": "https://github.com/protocolguild/documentation/blob/main/docs/01-membership.md",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://github.com/protocolguild/documentation/blob/main/docs/01-membership.md",
+      "claim": "Membership criteria, six months of ongoing contributions and peer-curated process.",
+      "publisher": "Protocol Guild",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://protocol-guild.readthedocs.io/en/latest/",
+      "claim": "Collective funding, member registry and onchain distribution.",
+      "publisher": "Protocol Guild",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "The Guild is for established core contributors and cannot be treated as an open grant round."
+}

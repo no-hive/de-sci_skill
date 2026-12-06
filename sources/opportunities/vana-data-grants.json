@@ -66,7 +66,7 @@
   "sources": [
     {
       "url": "https://vana.org/participate",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Vana lists Data Grants as rolling on its participation page.",
       "publisher": "Vana",
       "published_at": null,
       "updated_at": null,
@@ -82,5 +82,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2026-12-13",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: Vana lists Data Grants as rolling on its participation page. The linked guide leads to an ecosystem documentation page; current application procedure, eligibility and funding amounts were not confirmed."
 }

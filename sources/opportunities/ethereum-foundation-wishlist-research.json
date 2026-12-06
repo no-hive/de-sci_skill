@@ -1,0 +1,84 @@
+{
+  "id": "ethereum-foundation-wishlist-research",
+  "name": "Ethereum Foundation research and infrastructure Wishlist",
+  "organization": "Ethereum Foundation",
+  "project_url": "https://esp.ethereum.foundation/",
+  "kind": "funding",
+  "summary": "Monitor Ethereum ecosystem Wishlist opportunities for research and open infrastructure.",
+  "disciplines": [
+    "cryptography",
+    "computer science",
+    "blockchain research"
+  ],
+  "work_types": [
+    "research",
+    "open source development"
+  ],
+  "research_needs": [
+    "funding"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Ethereum Foundation research and infrastructure Wishlist",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Apply to a relevant active item when available; funded outputs must be open-source or freely available."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "closed",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Individual Wishlist items may offer non-dilutive funding for work supporting Ethereum."
+  ],
+  "limitations": [
+    "No active Wishlist items were listed at the time of review; future items and terms are unknown.",
+    "Research must align with a specific published item and strengthen the Ethereum ecosystem."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Grants are paid in ETH by default; limited exceptions may be considered.",
+  "data_requirements": [],
+  "ip_terms": "Grant-funded outputs must be open-source or otherwise freely available.",
+  "risks": [],
+  "official_url": "https://esp.ethereum.foundation/applicants/wishlist",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://esp.ethereum.foundation/applicants/wishlist",
+      "claim": "Wishlist approach, no active items and default ETH payment.",
+      "publisher": "Ethereum Foundation",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://esp.ethereum.foundation/applicants",
+      "claim": "Open output expectations, review criteria and payment details.",
+      "publisher": "Ethereum Foundation",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Wishlist has no active items; this does not establish that every separate ESP RFP is closed."
+}

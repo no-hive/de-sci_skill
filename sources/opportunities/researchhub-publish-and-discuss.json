@@ -65,7 +65,7 @@
   "sources": [
     {
       "url": "https://www.researchhub.com/about",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "ResearchHub describes open research publication and discussion on its about page.",
       "publisher": "ResearchHub",
       "published_at": null,
       "updated_at": null,
@@ -81,5 +81,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: ResearchHub describes open research publication and discussion on its about page. Specific publishing terms, access restrictions and costs require separate verification."
 }

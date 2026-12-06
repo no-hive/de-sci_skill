@@ -1,0 +1,79 @@
+{
+  "id": "drips-open-source-project-funding",
+  "name": "Claim open-source project funding",
+  "organization": "Drips",
+  "project_url": "https://www.drips.network/",
+  "kind": "funding",
+  "summary": "Claim a GitHub open-source project and configure how incoming support is split.",
+  "disciplines": [
+    "open source",
+    "research software",
+    "cryptography"
+  ],
+  "work_types": [
+    "open source development",
+    "software maintenance"
+  ],
+  "research_needs": [
+    "funding",
+    "software sustainability"
+  ],
+  "stages": [
+    "development",
+    "maintenance"
+  ],
+  "program_name": "Claim open-source project funding",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Maintain an open-source GitHub repository and be able to add a FUNDING.json file to its default branch."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Receive any available and future contributions and allocate shares to maintainers and dependencies."
+  ],
+  "limitations": [
+    "Designed for open-source GitHub repositories; being listed or claimed does not guarantee any contribution.",
+    "Repository claiming and actual receipt of funding were not tested."
+  ],
+  "costs": [
+    "Ethereum transaction gas applies to claiming; actual amount varies."
+  ],
+  "token_requirement": "unknown",
+  "wallet_requirement": "An Ethereum wallet and ETH for gas are required according to the documentation.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Wallet ownership and payout splits affect control of funds; transfers and allocations may be public."
+  ],
+  "official_url": "https://docs.drips.network/get-support/claim-your-repository/",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.drips.network/get-support/claim-your-repository/",
+      "claim": "GitHub project claim, FUNDING.json, wallet, gas and funding splits.",
+      "publisher": "Drips",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Projects can receive funding before claim, but actual contributions are not guaranteed."
+}

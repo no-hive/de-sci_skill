@@ -1,0 +1,88 @@
+{
+  "id": "giveth-quadratic-funding-rounds",
+  "name": "Apply to Giveth quadratic funding rounds",
+  "organization": "Giveth",
+  "project_url": "https://giveth.io/",
+  "kind": "funding",
+  "summary": "Seek community donations and matching through an eligible public-goods funding round.",
+  "disciplines": [
+    "multidisciplinary",
+    "environment",
+    "open science",
+    "open source"
+  ],
+  "work_types": [
+    "fundraising",
+    "public goods development"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Apply to Giveth quadratic funding rounds",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Meet the individual round requirements and project verification requirements where applicable."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Eligible projects may receive donations and matching funds when selected for a round."
+  ],
+  "limitations": [
+    "No currently open round was verified. Each round has its own dates, scope and eligibility.",
+    "GIVbacks eligibility and project verification are separate processes and do not guarantee admission or matching.",
+    "Estimated matching can change after eligibility and fraud checks."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "A suitable receiving wallet is generally needed; confirm the specific round requirements.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Crypto values and fees may change; public contributions and eligibility are subject to review."
+  ],
+  "official_url": "https://docs.giveth.io/quadraticfunding",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.giveth.io/quadraticfunding",
+      "claim": "Quadratic funding mechanism, eligibility, matching estimates and round-specific rules.",
+      "publisher": "Giveth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.giveth.io/projectverification",
+      "claim": "GIVbacks project eligibility and verification, including public-goods and evidence requirements.",
+      "publisher": "Giveth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "No specific current round, deadline or matching amount was verified. GIVbacks rewards donors and is not a guaranteed payment to the project."
+}

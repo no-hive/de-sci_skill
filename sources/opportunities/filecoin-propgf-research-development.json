@@ -1,0 +1,85 @@
+{
+  "id": "filecoin-propgf-research-development",
+  "name": "Filecoin ProPGF research and development funding",
+  "organization": "Filecoin Public Goods Funding",
+  "project_url": "https://www.filpgf.io/",
+  "kind": "funding",
+  "summary": "Explore R&D funding for work addressing gaps in the Filecoin network.",
+  "disciplines": [
+    "distributed systems",
+    "data storage",
+    "computer science"
+  ],
+  "work_types": [
+    "research",
+    "open source development",
+    "infrastructure"
+  ],
+  "research_needs": [
+    "funding",
+    "research infrastructure"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Filecoin ProPGF research and development funding",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Address a Filecoin network gap and check the applicable RFP requirements."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "R&D program describes staged funding for work addressing network gaps."
+  ],
+  "limitations": [
+    "A specific currently open RFP, application deadline and funding amount were not verified.",
+    "Project and licensing requirements may vary by funding channel; confirm the specific RFP."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Open-source expectations and license requirements depend on the applicable funding channel; confirm before applying.",
+  "risks": [],
+  "official_url": "https://www.filpgf.io/rnd/",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.filpgf.io/rnd/",
+      "claim": "R&D program focus, RFPs and staged funding.",
+      "publisher": "Filecoin Public Goods Funding",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://fil.org/grants",
+      "claim": "Foundation directs current funding requests to ProPGF and lists general open-source criteria.",
+      "publisher": "Filecoin Foundation",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Foundation page lists MIT/Apache-2.0 dual licensing as general criteria for its grants; applicability to each ProPGF RFP is unconfirmed."
+}

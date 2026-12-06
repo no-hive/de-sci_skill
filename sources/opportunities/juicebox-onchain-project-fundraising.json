@@ -1,0 +1,90 @@
+{
+  "id": "juicebox-onchain-project-fundraising",
+  "name": "Create an onchain fundraising project",
+  "organization": "Juicebox",
+  "project_url": "https://juicebox.money/",
+  "kind": "funding",
+  "summary": "Configure a project treasury and accept community payments using onchain rules.",
+  "disciplines": [
+    "multidisciplinary",
+    "open source",
+    "environment"
+  ],
+  "work_types": [
+    "fundraising",
+    "project development"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Create an onchain fundraising project",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Configure project rules and sign an onchain launch transaction."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Launch a project without code and set payment, payout and treasury rules."
+  ],
+  "limitations": [
+    "This is fundraising infrastructure, not a grant or guaranteed source of donors.",
+    "Project payments can create tokens and can give holders cash-out rights depending on rules; carefully review the configuration.",
+    "Current chain availability, geographic restrictions and conditions must be checked before launch."
+  ],
+  "costs": [
+    "The site lists launch fees up to 0.001 ETH per chain plus gas and a 2.5% fee on specified outgoing flows; check current rules."
+  ],
+  "token_requirement": "Payment can create project tokens; token and cash-out rules depend on the configuration.",
+  "wallet_requirement": "Wallet needed to launch and sign transactions.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Smart contract settings, ownership NFT, token-holder rights, price volatility and transaction fees can affect access to funds."
+  ],
+  "official_url": "https://juicebox.money/build",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://juicebox.money/learn",
+      "claim": "Payment, project ownership, cash-out rules and fees.",
+      "publisher": "Juicebox",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://juicebox.money/build",
+      "claim": "No-code project launch, rules, per-chain creation fee and gas.",
+      "publisher": "Juicebox",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Onchain funding mechanism; no project was launched and current eligibility was not tested."
+}

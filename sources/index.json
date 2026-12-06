@@ -24,7 +24,33 @@
         "early-stage",
         "development"
       ],
-      "status": "unknown"
+      "status": "open"
+    },
+    {
+      "id": "base-batches-accelerator",
+      "path": "opportunities/base-batches-accelerator.json",
+      "name": "Base Batches startup accelerator",
+      "organization": "Base",
+      "kind": "funding",
+      "disciplines": [
+        "software",
+        "blockchain infrastructure"
+      ],
+      "work_types": [
+        "product development",
+        "fundraising",
+        "entrepreneurship"
+      ],
+      "research_needs": [
+        "startup support",
+        "funding",
+        "mentorship"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "closed"
     },
     {
       "id": "bio-launchpad-funding",
@@ -73,7 +99,7 @@
         "idea",
         "early-stage"
       ],
-      "status": "active"
+      "status": "unknown"
     },
     {
       "id": "cryodao-fellowship",
@@ -99,6 +125,315 @@
       "status": "open"
     },
     {
+      "id": "desci-nodes-research-publication",
+      "path": "opportunities/desci-nodes-research-publication.json",
+      "name": "Publish research objects with DeSci Nodes",
+      "organization": "DeSci Labs",
+      "kind": "publishing",
+      "disciplines": [
+        "multidisciplinary"
+      ],
+      "work_types": [
+        "publishing",
+        "data sharing",
+        "research dissemination"
+      ],
+      "research_needs": [
+        "dissemination",
+        "open data",
+        "research reproducibility"
+      ],
+      "stages": [
+        "any"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "drips-open-source-project-funding",
+      "path": "opportunities/drips-open-source-project-funding.json",
+      "name": "Claim open-source project funding",
+      "organization": "Drips",
+      "kind": "funding",
+      "disciplines": [
+        "open source",
+        "research software",
+        "cryptography"
+      ],
+      "work_types": [
+        "open source development",
+        "software maintenance"
+      ],
+      "research_needs": [
+        "funding",
+        "software sustainability"
+      ],
+      "stages": [
+        "development",
+        "maintenance"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "drips-wave-open-source-contributions",
+      "path": "opportunities/drips-wave-open-source-contributions.json",
+      "name": "Participate in Drips Wave open-source work",
+      "organization": "Drips",
+      "kind": "collaboration",
+      "disciplines": [
+        "open source",
+        "research software"
+      ],
+      "work_types": [
+        "software development",
+        "software maintenance"
+      ],
+      "research_needs": [
+        "collaboration",
+        "potential compensation"
+      ],
+      "stages": [
+        "development",
+        "maintenance"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "ethereum-foundation-academic-research-round",
+      "path": "opportunities/ethereum-foundation-academic-research-round.json",
+      "name": "Ethereum Foundation Academic Grants Round",
+      "organization": "Ethereum Foundation",
+      "kind": "funding",
+      "disciplines": [
+        "cryptography",
+        "computer science",
+        "economics",
+        "blockchain research"
+      ],
+      "work_types": [
+        "academic research",
+        "formal verification",
+        "open research"
+      ],
+      "research_needs": [
+        "funding"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "closed"
+    },
+    {
+      "id": "ethereum-foundation-wishlist-research",
+      "path": "opportunities/ethereum-foundation-wishlist-research.json",
+      "name": "Ethereum Foundation research and infrastructure Wishlist",
+      "organization": "Ethereum Foundation",
+      "kind": "funding",
+      "disciplines": [
+        "cryptography",
+        "computer science",
+        "blockchain research"
+      ],
+      "work_types": [
+        "research",
+        "open source development"
+      ],
+      "research_needs": [
+        "funding"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "closed"
+    },
+    {
+      "id": "filecoin-propgf-research-development",
+      "path": "opportunities/filecoin-propgf-research-development.json",
+      "name": "Filecoin ProPGF research and development funding",
+      "organization": "Filecoin Public Goods Funding",
+      "kind": "funding",
+      "disciplines": [
+        "distributed systems",
+        "data storage",
+        "computer science"
+      ],
+      "work_types": [
+        "research",
+        "open source development",
+        "infrastructure"
+      ],
+      "research_needs": [
+        "funding",
+        "research infrastructure"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "gitcoin-grants-public-goods-rounds",
+      "path": "opportunities/gitcoin-grants-public-goods-rounds.json",
+      "name": "Apply to Gitcoin public goods funding rounds",
+      "organization": "Gitcoin",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary",
+        "open source",
+        "cryptography",
+        "environment",
+        "open science"
+      ],
+      "work_types": [
+        "fundraising",
+        "open source development",
+        "research"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "giveth-project-donations",
+      "path": "opportunities/giveth-project-donations.json",
+      "name": "Create a public-interest fundraising project on Giveth",
+      "organization": "Giveth",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary",
+        "environment",
+        "open science"
+      ],
+      "work_types": [
+        "fundraising",
+        "project outreach"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "giveth-quadratic-funding-rounds",
+      "path": "opportunities/giveth-quadratic-funding-rounds.json",
+      "name": "Apply to Giveth quadratic funding rounds",
+      "organization": "Giveth",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary",
+        "environment",
+        "open science",
+        "open source"
+      ],
+      "work_types": [
+        "fundraising",
+        "public goods development"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "juicebox-onchain-project-fundraising",
+      "path": "opportunities/juicebox-onchain-project-fundraising.json",
+      "name": "Create an onchain fundraising project",
+      "organization": "Juicebox",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary",
+        "open source",
+        "environment"
+      ],
+      "work_types": [
+        "fundraising",
+        "project development"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ma-earth-nature-funding-round-4",
+      "path": "opportunities/ma-earth-nature-funding-round-4.json",
+      "name": "Ma Earth nature projects funding round 4",
+      "organization": "Ma Earth",
+      "kind": "funding",
+      "disciplines": [
+        "environment",
+        "ecology",
+        "regenerative agriculture"
+      ],
+      "work_types": [
+        "land stewardship",
+        "community conservation",
+        "regenerative projects"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "development"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "id": "monero-ccs-community-research-funding",
+      "path": "opportunities/monero-ccs-community-research-funding.json",
+      "name": "Monero community crowdfunding proposals",
+      "organization": "Monero Community Crowdfunding System",
+      "kind": "funding",
+      "disciplines": [
+        "cryptography",
+        "privacy",
+        "computer science"
+      ],
+      "work_types": [
+        "research",
+        "open source development",
+        "proposal writing"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "idea",
+        "development"
+      ],
+      "status": "active"
+    },
+    {
       "id": "ocean-compute-to-data",
       "path": "opportunities/ocean-compute-to-data.json",
       "name": "Compute-to-data infrastructure",
@@ -119,7 +454,7 @@
       "stages": [
         "development"
       ],
-      "status": "active"
+      "status": "unknown"
     },
     {
       "id": "ocean-network-compute",
@@ -142,6 +477,83 @@
       "stages": [
         "development",
         "research"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "octant-atlas-public-goods-funding",
+      "path": "opportunities/octant-atlas-public-goods-funding.json",
+      "name": "Apply for public goods funding through Octant Atlas",
+      "organization": "Octant",
+      "kind": "funding",
+      "disciplines": [
+        "multidisciplinary",
+        "climate",
+        "cryptography",
+        "open science"
+      ],
+      "work_types": [
+        "fundraising",
+        "research",
+        "public goods development"
+      ],
+      "research_needs": [
+        "funding",
+        "community"
+      ],
+      "stages": [
+        "idea",
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "poscidon-personalized-medicine-funding",
+      "path": "opportunities/poscidon-personalized-medicine-funding.json",
+      "name": "Personalized medicine research funding",
+      "organization": "PoSciDonDAO",
+      "kind": "funding",
+      "disciplines": [
+        "personalized medicine",
+        "biotechnology",
+        "biomedical research"
+      ],
+      "work_types": [
+        "translational research",
+        "project development"
+      ],
+      "research_needs": [
+        "funding",
+        "commercialization"
+      ],
+      "stages": [
+        "early-stage"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "protocol-guild-ethereum-core-research",
+      "path": "opportunities/protocol-guild-ethereum-core-research.json",
+      "name": "Protocol Guild membership for Ethereum core research",
+      "organization": "Protocol Guild",
+      "kind": "funding",
+      "disciplines": [
+        "cryptography",
+        "computer science",
+        "blockchain research"
+      ],
+      "work_types": [
+        "protocol research",
+        "open source development"
+      ],
+      "research_needs": [
+        "funding",
+        "research community"
+      ],
+      "stages": [
+        "development",
+        "maintenance"
       ],
       "status": "active"
     },
@@ -238,6 +650,56 @@
       "status": "unknown"
     },
     {
+      "id": "valleydao-contributor-collaboration",
+      "path": "opportunities/valleydao-contributor-collaboration.json",
+      "name": "Contribute to climate biotechnology projects",
+      "organization": "ValleyDAO",
+      "kind": "collaboration",
+      "disciplines": [
+        "synthetic biology",
+        "climate biotechnology"
+      ],
+      "work_types": [
+        "research collaboration",
+        "business development",
+        "fundraising"
+      ],
+      "research_needs": [
+        "collaboration",
+        "professional development"
+      ],
+      "stages": [
+        "any"
+      ],
+      "status": "unknown"
+    },
+    {
+      "id": "valleydao-synthetic-biology-funding",
+      "path": "opportunities/valleydao-synthetic-biology-funding.json",
+      "name": "Translational synthetic biology funding",
+      "organization": "ValleyDAO",
+      "kind": "funding",
+      "disciplines": [
+        "synthetic biology",
+        "climate biotechnology",
+        "food security"
+      ],
+      "work_types": [
+        "translational research",
+        "project development"
+      ],
+      "research_needs": [
+        "funding",
+        "commercialization",
+        "expert feedback"
+      ],
+      "stages": [
+        "early-stage",
+        "development"
+      ],
+      "status": "unknown"
+    },
+    {
       "id": "vana-data-access",
       "path": "opportunities/vana-data-access.json",
       "name": "Permissioned data access for applications",
@@ -284,7 +746,7 @@
         "idea",
         "development"
       ],
-      "status": "active"
+      "status": "unknown"
     },
     {
       "id": "vana-data-grants",
@@ -359,6 +821,30 @@
         "development"
       ],
       "status": "unknown"
+    },
+    {
+      "id": "vitalabs-season-2-fellowship",
+      "path": "opportunities/vitalabs-season-2-fellowship.json",
+      "name": "VitaLabs Season 2 Fellowship",
+      "organization": "VitaDAO",
+      "kind": "collaboration",
+      "disciplines": [
+        "longevity",
+        "aging biology",
+        "biotechnology"
+      ],
+      "work_types": [
+        "research collaboration",
+        "project development"
+      ],
+      "research_needs": [
+        "collaboration",
+        "incubation"
+      ],
+      "stages": [
+        "early-stage"
+      ],
+      "status": "open"
     }
   ]
 }

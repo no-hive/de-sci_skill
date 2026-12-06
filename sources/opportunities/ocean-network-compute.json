@@ -29,7 +29,7 @@
     "exclusions": [],
     "geography_scope": "unknown"
   },
-  "status": "active",
+  "status": "unknown",
   "deadline": null,
   "deadline_timezone": null,
   "rolling": false,
@@ -41,7 +41,7 @@
   ],
   "costs": [],
   "token_requirement": "unknown",
-  "wallet_requirement": "unknown",
+  "wallet_requirement": "The September 2026 announcement says a funded wallet on Base is needed; check current requirements.",
   "data_requirements": [],
   "ip_terms": "unknown",
   "risks": [],
@@ -59,7 +59,7 @@
   "sources": [
     {
       "url": "https://nodes.oceanprotocol.com/",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "The September 2026 Ocean announcement describes inference, compute jobs and wallet requirements.",
       "publisher": "Ocean Protocol",
       "published_at": null,
       "updated_at": null,
@@ -68,7 +68,7 @@
     },
     {
       "url": "https://blog.oceanprotocol.com/ocean-network-inference-is-on-your-first-6-hours-are-on-us-56754de01884",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Additional background; individual terms require separate verification.",
       "publisher": "Ocean Protocol",
       "published_at": "2026-09-11",
       "updated_at": null,
@@ -84,5 +84,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: The September 2026 Ocean announcement describes inference, compute jobs and wallet requirements. The dashboard could not be opened in this review; current availability, prices and promotional credits remain unconfirmed."
 }

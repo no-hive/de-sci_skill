@@ -1,0 +1,81 @@
+{
+  "id": "vitalabs-season-2-fellowship",
+  "name": "VitaLabs Season 2 Fellowship",
+  "organization": "VitaDAO",
+  "project_url": "https://www.vitadao.com/",
+  "kind": "collaboration",
+  "summary": "Apply to join an interdisciplinary early-stage longevity research incubator.",
+  "disciplines": [
+    "longevity",
+    "aging biology",
+    "biotechnology"
+  ],
+  "work_types": [
+    "research collaboration",
+    "project development"
+  ],
+  "research_needs": [
+    "collaboration",
+    "incubation"
+  ],
+  "stages": [
+    "early-stage"
+  ],
+  "program_name": "VitaLabs Season 2 Fellowship",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "open",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Selected fellows join interdisciplinary teams working on longevity research projects."
+  ],
+  "limitations": [
+    "Funding, compensation, eligibility, deadline and intellectual property terms for individual fellows require confirmation.",
+    "The linked form did not render beyond its title; application submission was not tested."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Project and contributor terms are unconfirmed; the program describes contributor-owned project IP.",
+  "risks": [],
+  "official_url": "https://www.vitadao.com/vita-labs",
+  "application_url": "https://airtable.com/app2qj6LmnX3PAPkk/shrwbvXcuoTpRUaBA",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.vitadao.com/vita-labs",
+      "claim": "Season 2 advertised as open, application link and fellowship structure.",
+      "publisher": "VitaDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.vitadao.com/projects",
+      "claim": "Lists VitaLabs as an early-stage longevity research incubator accepting funding applications.",
+      "publisher": "VitaDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Distinct from the historical VitaDAO Longevity Fellowship microgrant program. Website says Season 2 is open without a verified closing date."
+}

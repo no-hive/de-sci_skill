@@ -38,7 +38,8 @@
   ],
   "limitations": [
     "Funding is not guaranteed; confirm eligibility and payout route for each proposal.",
-    "International university applicants should verify whether a US 501(c)(3) intermediary is required."
+    "International university applicants should verify whether a US 501(c)(3) intermediary is required.",
+    "The funding page describes direct RSC payments, while recipient documentation describes conversion and cash donation through Endaoment for university proposals; verify the applicable payout route."
   ],
   "costs": [],
   "token_requirement": "unknown",
@@ -67,7 +68,7 @@
   "sources": [
     {
       "url": "https://www.researchhub.com/fund",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "The funding page describes RFPs and independent proposals; recipient documentation requires identity verification and linked ORCID.",
       "publisher": "ResearchHub",
       "published_at": null,
       "updated_at": null,
@@ -76,7 +77,7 @@
     },
     {
       "url": "https://docs.researchhub.com/researchhub/product-features/fund/funding-recipients",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "University crowdfunding process, identity and ORCID requirements, Endaoment cash route, and international intermediary note.",
       "publisher": "ResearchHub",
       "published_at": null,
       "updated_at": null,
@@ -92,5 +93,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: The funding page describes RFPs and independent proposals; recipient documentation requires identity verification and linked ORCID. Eligibility, payout and any intermediary requirements vary by proposal and were not fully verified."
 }

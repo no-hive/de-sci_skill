@@ -1,0 +1,88 @@
+{
+  "id": "ma-earth-nature-funding-round-4",
+  "name": "Ma Earth nature projects funding round 4",
+  "organization": "Ma Earth",
+  "project_url": "https://maearth.com/",
+  "kind": "funding",
+  "summary": "Apply for community fundraising and matching for established regenerative and nature projects.",
+  "disciplines": [
+    "environment",
+    "ecology",
+    "regenerative agriculture"
+  ],
+  "work_types": [
+    "land stewardship",
+    "community conservation",
+    "regenerative projects"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "development"
+  ],
+  "program_name": "Ma Earth nature projects funding round 4",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Established, community-led nature or regenerative project; provide reporting and meet nonprofit and payout conditions."
+    ],
+    "exclusions": [],
+    "geography_scope": "restricted"
+  },
+  "status": "upcoming",
+  "deadline": "2027-02-28",
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Selected projects fundraise with community support and a matching pool; the page advertises a $500,000 pool."
+  ],
+  "limitations": [
+    "Applications are scheduled for 1–28 February 2027; selection and funding are not guaranteed.",
+    "Projects seek $2,000–$15,000 and need a demonstrated local track record and ongoing reporting.",
+    "A host partner is required for applicants who are not registered nonprofits or are outside a Stripe-supported country.",
+    "Wallet, payout fees and any use of blockchain in this specific round have not been confirmed."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Unknown; page describes Stripe and host partners, not a confirmed crypto wallet requirement.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Matching amounts depend on round rules and supporter participation."
+  ],
+  "official_url": "https://maearth.com/fundraise",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://maearth.com/fundraise",
+      "claim": "2027 round dates, stated matching pool, eligibility and host partner requirements.",
+      "publisher": "Ma Earth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://news.maearth.com/p/grants-round-2-recap",
+      "claim": "A previous Ma Earth round used Gitcoin and blockchain-based quadratic funding; this does not establish the technology used in round 4.",
+      "publisher": "Ma Earth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Past blockchain/Gitcoin connection documented for round 2; current round 4 platform or blockchain connection not independently verified. Application opens 2027-02-01; closing date may change."
+}

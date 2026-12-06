@@ -65,7 +65,7 @@
   "sources": [
     {
       "url": "https://www.vitadao.com/projects/vitadao-fellowship",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "The VitaDAO project page describes need-based microgrants for students and early-career longevity participants.",
       "publisher": "VitaDAO",
       "published_at": null,
       "updated_at": null,
@@ -74,12 +74,12 @@
     }
   ],
   "latest_project_activity": {
-    "date": "2026-11-29",
-    "date_precision": "day",
-    "description": "A longevity research funding proposal appeared in the governance forum.",
-    "source_url": "https://gov.vitadao.com/latest"
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: The VitaDAO project page describes need-based microgrants for students and early-career longevity participants. The page labels the initiative operational but no current application round or application link was verified."
 }

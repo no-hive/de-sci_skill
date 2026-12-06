@@ -41,7 +41,8 @@
   ],
   "limitations": [
     "Funding is selective; IP, licensing and transaction structure depend on the project.",
-    "Confirm whether the intake is currently accepting proposals."
+    "Confirm whether the intake is currently accepting proposals.",
+    "VitaLabs Season 2 Fellowship is a distinct collaboration route with its own application; see the separate catalog record."
   ],
   "costs": [],
   "token_requirement": "unknown",
@@ -70,7 +71,7 @@
   "sources": [
     {
       "url": "https://www.vitadao.com/vita-labs",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "VitaLabs describes early-stage longevity incubation; VitaDAO’s November 2026 newsletter invites funding inquiries.",
       "publisher": "VitaDAO",
       "published_at": null,
       "updated_at": null,
@@ -79,7 +80,16 @@
     },
     {
       "url": "https://www.vitadao.com/blog/vitadao-longevity-newsletter-august-26",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Additional background; individual terms require separate verification.",
+      "publisher": "VitaDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.vitadao.com/blog/vitadao-longevity-newsletter-november-26",
+      "claim": "Invites inquiries about translational longevity research funding.",
       "publisher": "VitaDAO",
       "published_at": null,
       "updated_at": null,
@@ -88,12 +98,12 @@
     }
   ],
   "latest_project_activity": {
-    "date": "2026-11-29",
-    "date_precision": "day",
-    "description": "A longevity research funding proposal appeared in the governance forum.",
-    "source_url": "https://gov.vitadao.com/latest"
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: VitaLabs describes early-stage longevity incubation; VitaDAO’s November 2026 newsletter invites funding inquiries. The two routes have distinct terms; a current research funding application round and individual terms were not verified."
 }

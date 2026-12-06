@@ -1,0 +1,86 @@
+{
+  "id": "ethereum-foundation-academic-research-round",
+  "name": "Ethereum Foundation Academic Grants Round",
+  "organization": "Ethereum Foundation",
+  "project_url": "https://esp.ethereum.foundation/",
+  "kind": "funding",
+  "summary": "Academic research funding round covering Ethereum-related topics including cryptography and protocol research.",
+  "disciplines": [
+    "cryptography",
+    "computer science",
+    "economics",
+    "blockchain research"
+  ],
+  "work_types": [
+    "academic research",
+    "formal verification",
+    "open research"
+  ],
+  "research_needs": [
+    "funding"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Ethereum Foundation Academic Grants Round",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "The 2025 round required formal academic research and open-access outputs; future criteria may differ."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "closed",
+  "deadline": "2025-03-24",
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Previous round funded selected academic research relevant to Ethereum."
+  ],
+  "limitations": [
+    "The page says the documented 2025 grant wave is closed; a later wave was not confirmed.",
+    "Previous eligibility, dates and requirements may change in a future round."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "The 2025 round required open-access research outputs with a free and permissive license.",
+  "risks": [],
+  "official_url": "https://esp.ethereum.foundation/academic-grants",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://esp.ethereum.foundation/academic-grants",
+      "claim": "2025 academic round scope, closed status, requirements and dates.",
+      "publisher": "Ethereum Foundation",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://esp.ethereum.foundation/applicants/open-rounds",
+      "claim": "No currently active grant rounds listed.",
+      "publisher": "Ethereum Foundation",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Historical 2025 deadline only; no future deadline or funding amount confirmed."
+}

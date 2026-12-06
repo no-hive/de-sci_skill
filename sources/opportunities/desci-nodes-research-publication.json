@@ -1,0 +1,96 @@
+{
+  "id": "desci-nodes-research-publication",
+  "name": "Publish research objects with DeSci Nodes",
+  "organization": "DeSci Labs",
+  "project_url": "https://desci.com/",
+  "kind": "publishing",
+  "summary": "Share research manuscripts, data and code as versioned research objects.",
+  "disciplines": [
+    "multidisciplinary"
+  ],
+  "work_types": [
+    "publishing",
+    "data sharing",
+    "research dissemination"
+  ],
+  "research_needs": [
+    "dissemination",
+    "open data",
+    "research reproducibility"
+  ],
+  "stages": [
+    "any"
+  ],
+  "program_name": "Publish research objects with DeSci Nodes",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Documentation describes ORCID or a decentralized identifier as publishing credentials; check current requirements."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Publish related research materials together; readers can browse published work."
+  ],
+  "limitations": [
+    "The product documentation warns it may be out of date; verify current account, storage, pricing and availability.",
+    "Published versions are public and cannot be removed according to the documentation."
+  ],
+  "costs": [
+    "Documentation says publishing and reading have no charge; current charges are unconfirmed."
+  ],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Documentation describes ORCID as an alternative to a digital wallet; current requirements unconfirmed.",
+  "data_requirements": [],
+  "ip_terms": "Documentation says content remains property of original owners; authors choose licenses for components.",
+  "risks": [
+    "Published versions may remain public permanently; verify rights and do not upload private material."
+  ],
+  "official_url": "https://nodes.desci.com/",
+  "application_url": "https://nodes.desci.com/signup",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.desci.com/",
+      "claim": "Describes research objects, publication and platform documentation caveat.",
+      "publisher": "DeSci Labs",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.desci.com/create-and-publish/publish",
+      "claim": "Publishing credentials, licensing, visibility and irreversibility.",
+      "publisher": "DeSci Labs",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.desci.com/find-help/faq/using-nodes",
+      "claim": "Documentation says basic publication and reading have no charge, with possible future fees.",
+      "publisher": "DeSci Labs",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Live signup page is accessible, but account creation, publication and current terms were not tested. Documentation may be outdated."
+}

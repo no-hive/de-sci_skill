@@ -1,0 +1,81 @@
+{
+  "id": "drips-wave-open-source-contributions",
+  "name": "Participate in Drips Wave open-source work",
+  "organization": "Drips",
+  "project_url": "https://www.drips.network/",
+  "kind": "collaboration",
+  "summary": "Contribute to supported open-source issues through organizer-funded Wave programs.",
+  "disciplines": [
+    "open source",
+    "research software"
+  ],
+  "work_types": [
+    "software development",
+    "software maintenance"
+  ],
+  "research_needs": [
+    "collaboration",
+    "potential compensation"
+  ],
+  "stages": [
+    "development",
+    "maintenance"
+  ],
+  "program_name": "Participate in Drips Wave open-source work",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Wave organizers may provide a pool to reward eligible contributions."
+  ],
+  "limitations": [
+    "Current Wave programs, open issues, contributor eligibility and compensation are not verified.",
+    "Funds are distributed according to the organizer’s and program’s rules; compensation is not guaranteed."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Payout address requirements depend on the Wave; verify current rules.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [],
+  "official_url": "https://docs.drips.network/wave/maintainers/participating-in-a-wave/",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.drips.network/wave/maintainers/participating-in-a-wave/",
+      "claim": "Maintainer participation and organizer-funded pools for contributions.",
+      "publisher": "Drips",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.drips.network/legal/privacy",
+      "claim": "Wave contributor applications, points and payout process.",
+      "publisher": "Drips",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Distinct from claiming a project for donations; this record concerns work on issues and rewards in an organizer’s Wave."
+}

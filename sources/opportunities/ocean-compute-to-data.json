@@ -28,7 +28,7 @@
     "exclusions": [],
     "geography_scope": "unknown"
   },
-  "status": "active",
+  "status": "unknown",
   "deadline": null,
   "deadline_timezone": null,
   "rolling": false,
@@ -58,7 +58,7 @@
   "sources": [
     {
       "url": "https://docs.oceanprotocol.com/discover",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Ocean documentation describes compute-to-data as a technical capability.",
       "publisher": "Ocean Protocol",
       "published_at": null,
       "updated_at": null,
@@ -67,7 +67,7 @@
     },
     {
       "url": "https://docs.oceanprotocol.com/data-scientists",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Additional background; individual terms require separate verification.",
       "publisher": "Ocean Protocol",
       "published_at": null,
       "updated_at": null,
@@ -83,5 +83,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: Ocean documentation describes compute-to-data as a technical capability. A currently usable service, eligible data, security properties and support could not be verified."
 }

@@ -1,0 +1,97 @@
+{
+  "id": "giveth-project-donations",
+  "name": "Create a public-interest fundraising project on Giveth",
+  "organization": "Giveth",
+  "project_url": "https://giveth.io/",
+  "kind": "funding",
+  "summary": "Create a project page to receive cryptocurrency donations for a public-interest initiative.",
+  "disciplines": [
+    "multidisciplinary",
+    "environment",
+    "open science"
+  ],
+  "work_types": [
+    "fundraising",
+    "project outreach"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Create a public-interest fundraising project on Giveth",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Sign in and provide a project description and payout wallet; review submission rules."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "active",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "A project page can receive direct donations from supporters."
+  ],
+  "limitations": [
+    "Listing does not guarantee donations, verification or admission to a matching round.",
+    "Eligibility for GIVbacks or quadratic funding is separate from project creation.",
+    "Current geographic availability, platform fees and terms require confirmation."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "A wallet and receiving address are needed; supported networks and fees should be checked.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Donations and wallet activity may be public; crypto value and transaction fees can change."
+  ],
+  "official_url": "https://docs.giveth.io/createproject",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.giveth.io/createproject",
+      "claim": "Project creation workflow and wallet authorization.",
+      "publisher": "Giveth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.giveth.io/faq",
+      "claim": "Project and cryptocurrency donation platform overview.",
+      "publisher": "Giveth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://docs.giveth.io/projectverification",
+      "claim": "Separate verification and GIVbacks eligibility criteria.",
+      "publisher": "Giveth",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Documentation describes creation, but account creation and project publishing were not tested. Do not promise that every type of project is approved. Use the Create Project button after signing in; a direct creation URL could not be verified."
+}

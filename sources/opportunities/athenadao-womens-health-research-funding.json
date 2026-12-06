@@ -36,15 +36,15 @@
     "exclusions": [],
     "geography_scope": "worldwide"
   },
-  "status": "unknown",
+  "status": "open",
   "deadline": null,
   "deadline_timezone": null,
-  "rolling": false,
+  "rolling": true,
   "benefits": [
     "The researcher page describes typical funding of $50,000–$150,000, with variation by project."
   ],
   "limitations": [
-    "Projects are assessed in cohorts; confirm the next intake.",
+    "The FAQ says out-of-cohort applications are ongoing; confirm current review and selection timelines.",
     "IP ownership and licences are negotiated case by case."
   ],
   "costs": [],
@@ -54,7 +54,7 @@
   "ip_terms": "Negotiated per project; AthenaDAO or the institution and third parties may own or license IP.",
   "risks": [],
   "official_url": "https://www.athenadao.co/for-researchers",
-  "application_url": null,
+  "application_url": "https://airtable.com/appuuM8uHSzaBqeF5/shrlpC040Ex0css84",
   "contacts": [
     {
       "type": "email",
@@ -67,7 +67,7 @@
   "sources": [
     {
       "url": "https://www.athenadao.co/for-researchers",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "The researcher FAQ states that applications are ongoing, lists $50,000–$150,000 typical funding, worldwide eligibility, and project-specific IP terms.",
       "publisher": "AthenaDAO",
       "published_at": null,
       "updated_at": null,
@@ -83,5 +83,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: The researcher FAQ states that applications are ongoing, lists $50,000–$150,000 typical funding, worldwide eligibility, and project-specific IP terms. The linked submission form is accessible; funding and selection are not guaranteed."
 }

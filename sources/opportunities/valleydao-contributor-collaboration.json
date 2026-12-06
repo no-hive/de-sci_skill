@@ -1,0 +1,83 @@
+{
+  "id": "valleydao-contributor-collaboration",
+  "name": "Contribute to climate biotechnology projects",
+  "organization": "ValleyDAO",
+  "project_url": "https://www.valleydao.bio/",
+  "kind": "collaboration",
+  "summary": "Join a contributor community supporting climate biotechnology research and incubation.",
+  "disciplines": [
+    "synthetic biology",
+    "climate biotechnology"
+  ],
+  "work_types": [
+    "research collaboration",
+    "business development",
+    "fundraising"
+  ],
+  "research_needs": [
+    "collaboration",
+    "professional development"
+  ],
+  "stages": [
+    "any"
+  ],
+  "program_name": "Contribute to climate biotechnology projects",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Collaborate with researchers and entrepreneurs; the site describes GROW token rewards for contributions."
+  ],
+  "limitations": [
+    "Open roles, selection, token compensation, cash value and current participation conditions are unconfirmed.",
+    "The application link opens but form content did not render."
+  ],
+  "costs": [],
+  "token_requirement": "GROW is described as a possible contributor reward; token ownership as an entry requirement is unconfirmed.",
+  "wallet_requirement": "Unknown; payout requirements should be confirmed.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Token rewards can fluctuate in value; liquidity and payment terms are unconfirmed."
+  ],
+  "official_url": "https://www.valleydao.bio/get-involved",
+  "application_url": "https://airtable.com/appeJhTMXPmJTjLwI/shrd61RYaFp3nRaUY",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.valleydao.bio/get-involved",
+      "claim": "Contributor recruitment, collaboration areas, application link and GROW token rewards.",
+      "publisher": "ValleyDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.valleydao.bio/apply-for-funding",
+      "claim": "FAQ describes contributor qualifications and compensation; verify current terms.",
+      "publisher": "ValleyDAO",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "A listed application form is not proof that a suitable paid role is available."
+}

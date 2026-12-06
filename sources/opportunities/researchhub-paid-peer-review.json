@@ -4,7 +4,7 @@
   "organization": "ResearchHub",
   "project_url": "https://www.researchhub.com/",
   "kind": "other",
-  "summary": "Paid public peer review.",
+  "summary": "Paid public peer review of scientific funding proposals.",
   "disciplines": [
     "multidisciplinary"
   ],
@@ -36,7 +36,8 @@
   ],
   "limitations": [
     "Reviews require relevant expertise and editorial acceptance; individual bounties have their own deadlines.",
-    "RSC compensation is token-denominated; verify current payment and withdrawal terms."
+    "RSC compensation is token-denominated; verify current payment and withdrawal terms.",
+    "The advertised $150 payment applies to accepted proposal reviews; check the reward for each bounty."
   ],
   "costs": [],
   "token_requirement": "Payment is described as RSC; token ownership requirement for participation is not confirmed.",
@@ -65,7 +66,7 @@
   "sources": [
     {
       "url": "https://www.researchhub.com/peer-review",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "The peer-review page advertises $150 in RSC per accepted proposal review and editorial selection.",
       "publisher": "ResearchHub",
       "published_at": null,
       "updated_at": null,
@@ -81,5 +82,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: The peer-review page advertises $150 in RSC per accepted proposal review and editorial selection. The review concerns scientific proposals; check individual bounty terms and payment conditions."
 }

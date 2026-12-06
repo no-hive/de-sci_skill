@@ -9,3 +9,5 @@ Minimal landing page with agent selector, installation steps, copy controls and 
 
 ## Unreleased
 Use one agent-assisted installation prompt across the landing page and README. Remove obsolete platform-specific instructions and downloadable package maintenance.
+
+- Review the curated opportunities and expand the catalog with research, public-goods funding and Web3 project tools. Record unverified terms and round status.

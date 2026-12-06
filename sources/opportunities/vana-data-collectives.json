@@ -30,7 +30,7 @@
     "exclusions": [],
     "geography_scope": "unknown"
   },
-  "status": "active",
+  "status": "unknown",
   "deadline": null,
   "deadline_timezone": null,
   "rolling": false,
@@ -66,12 +66,12 @@
   ],
   "sources": [
     {
-      "url": "https://vana.org/participate",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "url": "https://vana.org/blog/the-vega-upgrade-is-live",
+      "claim": "Vana describes Data Collectives as pooled data in its September 2026 Vega announcement.",
       "publisher": "Vana",
-      "published_at": null,
+      "published_at": "2026-09-22",
       "updated_at": null,
-      "date_precision": "unknown",
+      "date_precision": "day",
       "checked_at": "2026-12-06"
     }
   ],
@@ -83,5 +83,5 @@
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: Vana describes Data Collectives as pooled data in its September 2026 Vega announcement. Current onboarding, tooling and availability for new collectives were not confirmed."
 }

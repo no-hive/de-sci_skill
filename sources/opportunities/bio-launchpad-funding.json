@@ -60,7 +60,7 @@
   "sources": [
     {
       "url": "https://bio.xyz/",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "BIO describes Launchpad as a community funding product on its homepage.",
       "publisher": "BIO Protocol",
       "published_at": null,
       "updated_at": null,
@@ -69,7 +69,7 @@
     },
     {
       "url": "https://x.com/paulkhls/status/2126324684488581185",
-      "claim": "Opportunity description, access or conditions; consult the source for details.",
+      "claim": "Additional background; individual terms require separate verification.",
       "publisher": "BIO Protocol",
       "published_at": null,
       "updated_at": null,
@@ -78,12 +78,12 @@
     }
   ],
   "latest_project_activity": {
-    "date": "2026-11-27",
-    "date_precision": "day",
-    "description": "BIO described its connected ecosystem and plans for Launchpad.",
-    "source_url": "https://x.com/BioProtocol/status/2126285980697292969"
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
   },
   "last_verified_at": "2026-12-06",
   "review_due_at": "2027-01-06",
-  "curator_notes": "Source publication and update dates are unspecified unless explicitly recorded. Verify current conditions before recommending."
+  "curator_notes": "Fact check 2026-12-06: BIO describes Launchpad as a community funding product on its homepage. Researcher intake, eligibility, terms and current availability were not independently confirmed; the app was not tested."
 }

@@ -1,0 +1,87 @@
+{
+  "id": "base-batches-accelerator",
+  "name": "Base Batches startup accelerator",
+  "organization": "Base",
+  "project_url": "https://www.base.org/",
+  "kind": "funding",
+  "summary": "Accelerator for early-stage teams building products on Base; may suit relevant DeSci infrastructure startups.",
+  "disciplines": [
+    "software",
+    "blockchain infrastructure"
+  ],
+  "work_types": [
+    "product development",
+    "fundraising",
+    "entrepreneurship"
+  ],
+  "research_needs": [
+    "startup support",
+    "funding",
+    "mentorship"
+  ],
+  "stages": [
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Base Batches startup accelerator",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Batch 004 focused on pre-seed, Base-first teams building for the onchain economy."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "closed",
+  "deadline": "2026-09-09",
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Batch 004 offered an eight-week accelerator and a conditional $100,000 investment offer."
+  ],
+  "limitations": [
+    "Batch 004 applications are closed; future dates and terms are unknown.",
+    "This is a startup accelerator and investment, not a research grant; fit depends on the cohort focus."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "unknown",
+  "data_requirements": [],
+  "ip_terms": "Investment, equity and IP terms not verified.",
+  "risks": [
+    "Investment offer was subject to due diligence; financial and equity terms were not verified."
+  ],
+  "official_url": "https://www.base.org/batches/apply",
+  "application_url": null,
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://www.base.org/batches/apply",
+      "claim": "Batch 004 application status.",
+      "publisher": "Base",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.base.org/blog/introducing-base-batches-004",
+      "claim": "Batch 004 investment offer, eligibility, timing and program support.",
+      "publisher": "Base",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2026-12-13",
+  "curator_notes": "Only Batch 004 is known closed; do not infer the status or terms of a future batch."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "octant-atlas-public-goods-funding",
+  "name": "Apply for public goods funding through Octant Atlas",
+  "organization": "Octant",
+  "project_url": "https://octant.build/",
+  "kind": "funding",
+  "summary": "Create an invited project profile and apply to eligible Octant funding rounds.",
+  "disciplines": [
+    "multidisciplinary",
+    "climate",
+    "cryptography",
+    "open science"
+  ],
+  "work_types": [
+    "fundraising",
+    "research",
+    "public goods development"
+  ],
+  "research_needs": [
+    "funding",
+    "community"
+  ],
+  "stages": [
+    "idea",
+    "early-stage",
+    "development"
+  ],
+  "program_name": "Apply for public goods funding through Octant Atlas",
+  "eligibility": {
+    "countries": [],
+    "institution_types": [],
+    "requirements": [
+      "Invitation for new project onboarding, a controlled Ethereum wallet, payout address and project-owner verification."
+    ],
+    "exclusions": [],
+    "geography_scope": "unknown"
+  },
+  "status": "unknown",
+  "deadline": null,
+  "deadline_timezone": null,
+  "rolling": false,
+  "benefits": [
+    "Selected projects can seek public goods funding in eligible rounds."
+  ],
+  "limitations": [
+    "A new project requires an invitation from Octant and project verification before publishing an application.",
+    "No currently open round or acceptance criteria for a particular scientific or environmental project were confirmed.",
+    "Having a profile does not guarantee eligibility or funding."
+  ],
+  "costs": [],
+  "token_requirement": "unknown",
+  "wallet_requirement": "Ethereum wallet for sign-in and an address for payouts are required; these can differ.",
+  "data_requirements": [],
+  "ip_terms": "unknown",
+  "risks": [
+    "Project profile information may be public; crypto funding and transaction fees carry variability."
+  ],
+  "official_url": "https://docs.octant.app/docs/projects/apply-for-funding/",
+  "application_url": "https://apply.octant.app/",
+  "contacts": [],
+  "sources": [
+    {
+      "url": "https://docs.octant.app/docs/projects/apply-for-funding/",
+      "claim": "Invitation, wallet, verification, project profiles, round application and supported categories.",
+      "publisher": "Octant",
+      "published_at": null,
+      "updated_at": null,
+      "date_precision": "unknown",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
+  "last_verified_at": "2026-12-06",
+  "review_due_at": "2027-01-06",
+  "curator_notes": "Atlas categories include Education & Research and Environment & Climate, but each funding round determines eligibility. GLM locking by donors is not established as a project requirement."
+}
