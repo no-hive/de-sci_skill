@@ -1,0 +1,31 @@
+name: Improve the skill
+description: Suggest an improvement to the skill's behavior, matching, guidance, or documentation.
+title: '[Skill] '
+body:
+  - type: markdown
+    attributes:
+      value: 'Thank you for helping improve DeSci Navigator. Please write in English and avoid sharing private research data.'
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What is difficult or missing? Who is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Describe the behavior or change you suggest.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example and useful links
+      description: Give an example request, expected result, or supporting sources if helpful.
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Include constraints or alternatives if relevant.

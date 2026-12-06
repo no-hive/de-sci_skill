@@ -1,0 +1,164 @@
+name: Add or revise an opportunity
+description: Suggest a new opportunity, correct an existing record, or report an outdated listing.
+title: '[Opportunity] '
+body:
+  - type: markdown
+    attributes:
+      value: 'Suggest one specific opportunity, program, or use per issue. This form creates a public issue, not a JSON file or pull request; a maintainer will review the submission and can prepare a PR. Use English and do not submit private data or credentials.'
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Type of change
+      options:
+        - Add a new opportunity
+        - Update an existing opportunity
+        - Report a closed or inactive opportunity
+    validations:
+      required: true
+  - type: input
+    id: existing_id
+    attributes:
+      label: Existing record ID or link
+      description: Required for a revision if known; leave blank for a new opportunity.
+  - type: input
+    id: opportunity_name
+    attributes:
+      label: Opportunity name
+      description: Name of the specific program or activity.
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: Project or organization
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Opportunity category
+      options:
+        - Funding
+        - Infrastructure
+        - Data
+        - Publishing
+        - Community
+        - Collaboration
+        - Equipment
+        - Other
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description and proposed changes
+      description: What can a researcher actually do? For a revision, explain what is outdated.
+    validations:
+      required: true
+  - type: input
+    id: disciplines
+    attributes:
+      label: Scientific disciplines
+      description: List applicable fields, separated by commas; say unknown if unclear.
+  - type: input
+    id: work_types
+    attributes:
+      label: Types of work
+      description: For example experimental research, peer review, data analysis or building a data collective.
+  - type: input
+    id: research_needs
+    attributes:
+      label: Research needs
+      description: For example funding, data access, collaboration or publication.
+  - type: input
+    id: stages
+    attributes:
+      label: Research or project stages
+      description: For example idea, planning, early-stage or development.
+  - type: input
+    id: program_name
+    attributes:
+      label: Specific program or call
+      description: Give its official name, if there is one.
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits and amounts
+      description: Describe what a researcher can receive; include amounts and currencies only when verified.
+  - type: dropdown
+    id: status
+    attributes:
+      label: Current status
+      options:
+        - Unknown
+        - Open
+        - Active ongoing service
+        - Upcoming
+        - Closed
+        - Inactive
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline and timezone
+      description: Use YYYY-MM-DD and specify the timezone, if known. Indicate rolling if confirmed.
+  - type: textarea
+    id: eligibility
+    attributes:
+      label: Eligibility and geography
+      description: Countries, institutional requirements, exclusions and other participation rules. Unknown is acceptable.
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Limitations, costs, tokens and wallet
+      description: Note fees, required tokens or wallet, risks and uncertainties.
+  - type: textarea
+    id: data_ip
+    attributes:
+      label: Data, privacy and intellectual property
+      description: Describe data, open-publication, IP ownership or licensing terms if known.
+  - type: input
+    id: official_url
+    attributes:
+      label: Official opportunity URL
+      description: Link to the specific program or opportunity page.
+    validations:
+      required: true
+  - type: input
+    id: project_url
+    attributes:
+      label: Project website
+  - type: input
+    id: application_url
+    attributes:
+      label: Application link
+      description: Direct application form, if available and verified.
+  - type: textarea
+    id: contacts
+    attributes:
+      label: Public contact channels
+      description: Public email, Discord, social account or contact form, with the official page confirming each contact.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and supported facts
+      description: Provide official source URLs and state which claims each supports. Include publication and update dates only when the source shows them.
+    validations:
+      required: true
+  - type: input
+    id: last_activity
+    attributes:
+      label: Latest observed project activity
+      description: Date, description and source URL of the most recent dated activity you found; this does not prove the opportunity is open.
+  - type: input
+    id: checked_date
+    attributes:
+      label: Date you checked the sources
+      description: Use YYYY-MM-DD; distinguish this from source publication or update dates.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Unknowns and additional notes
+      description: Include unresolved facts, conflicts, or useful context.

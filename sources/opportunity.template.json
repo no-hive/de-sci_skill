@@ -2,11 +2,14 @@
   "id": "replace-with-stable-slug",
   "name": "",
   "organization": "",
+  "project_url": "",
   "kind": "funding",
   "summary": "",
   "disciplines": [],
+  "work_types": [],
   "research_needs": [],
   "stages": [],
+  "program_name": null,
   "eligibility": {
     "countries": [],
     "institution_types": [],
@@ -19,6 +22,7 @@
   "deadline_timezone": null,
   "rolling": false,
   "benefits": [],
+  "limitations": [],
   "costs": [],
   "token_requirement": "unknown",
   "wallet_requirement": "unknown",
@@ -27,7 +31,14 @@
   "risks": [],
   "official_url": "",
   "application_url": null,
+  "contacts": [],
   "sources": [],
+  "latest_project_activity": {
+    "date": null,
+    "date_precision": "unknown",
+    "description": "",
+    "source_url": null
+  },
   "last_verified_at": null,
   "review_due_at": null,
   "curator_notes": ""
